@@ -25,18 +25,28 @@ jobs:
           DOMAIN="https://jointripjogja.my.id"
           echo '<?xml version="1.0" encoding="UTF-8"?>' > sitemap.xml
           echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' >> sitemap.xml
-          find . -type f -name "*.html" ! -path "./.git/*" | sort | while read -r file; do
+          find . -type f -name "*.html" ! -path "./.git/*" ! -name "blog.html" | sort | while read -r file; do
             clean_path="${file#./}"
             if [ "$clean_path" = "index.html" ]; then
               url="$DOMAIN/"
+              changefreq="weekly"; priority="1.0"
+            elif [ "$clean_path" = "blog/index.html" ]; then
+              url="$DOMAIN/blog/"
+              changefreq="weekly"; priority="0.8"
+            elif [ "$clean_path" = "merapi-glowing-lava-tour.html" ]; then
+              url="$DOMAIN/$clean_path"
+              changefreq="monthly"; priority="0.8"
             else
               url="$DOMAIN/$clean_path"
+              changefreq="monthly"; priority="0.7"
             fi
             lastmod=$(git log -1 --format="%cI" -- "$file")
             [ -z "$lastmod" ] && lastmod=$(date -u +"%Y-%m-%dT%H:%M:%SZ")
             echo "  <url>" >> sitemap.xml
             echo "    <loc>$url</loc>" >> sitemap.xml
             echo "    <lastmod>$lastmod</lastmod>" >> sitemap.xml
+            echo "    <changefreq>$changefreq</changefreq>" >> sitemap.xml
+            echo "    <priority>$priority</priority>" >> sitemap.xml
             echo "  </url>" >> sitemap.xml
           done
           echo '</urlset>' >> sitemap.xml
