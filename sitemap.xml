@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://jointripjogja.my.id/blog/</loc>
-    <lastmod>2026-12-11T04:39:38+07:00</lastmod>
+    <lastmod>2026-12-12T08:49:25+07:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -63,6 +63,12 @@
   <url>
     <loc>https://jointripjogja.my.id/blog/yogyakarta-3-day-itinerary-borobudur-prambanan-merapi.html</loc>
     <lastmod>2026-12-11T04:39:38+07:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jointripjogja.my.id/blog/yogyakarta-batik-living-art-try-it-yourself.html</loc>
+    <lastmod>2026-12-12T08:49:25+07:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
