@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://jointripjogja.my.id/blog/angkringan-yogyakarta-late-night-food-culture.html</loc>
+    <lastmod>2026-12-18T09:39:26+07:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://jointripjogja.my.id/blog/best-time-to-visit-borobudur-and-prambanan.html</loc>
     <lastmod>2026-12-11T04:39:38+07:00</lastmod>
     <changefreq>monthly</changefreq>
@@ -32,7 +38,7 @@
   </url>
   <url>
     <loc>https://jointripjogja.my.id/blog/</loc>
-    <lastmod>2026-12-16T09:46:18+07:00</lastmod>
+    <lastmod>2026-12-18T09:39:26+07:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
