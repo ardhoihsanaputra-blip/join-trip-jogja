@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://jointripjogja.my.id/blog/</loc>
-    <lastmod>2026-12-20T10:16:24+07:00</lastmod>
+    <lastmod>2026-12-22T15:45:28+07:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -91,6 +91,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://jointripjogja.my.id/blog/yogyakarta-coffee-culture-old-town-cafes.html</loc>
+    <lastmod>2026-12-22T15:45:28+07:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://jointripjogja.my.id/blog/yogyakarta-sultan-palace-royal-court-culture.html</loc>
     <lastmod>2026-12-16T09:46:18+07:00</lastmod>
     <changefreq>monthly</changefreq>
@@ -107,11 +113,5 @@
     <lastmod>2026-12-11T04:39:38+07:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jointripjogja.my.id/blog/yogyakarta-coffee-culture-old-town-cafes.html</loc>
-    <lastmod>2026-12-22T08:16:25+07:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
 </urlset>
